@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -v
+python3 -B -m problem_details_check.cli samples/valid_problem.json
+python3 -B -m problem_details_check samples/valid_problem.xml
+python3 -B -m problem_details_check.cli samples/valid_envelope.json
+python3 -B -m problem_details_check samples/valid_problem.json --compare-xml samples/valid_problem.xml
+for file in samples/broken_problem.json samples/broken_problem.xml samples/broken_envelope.json; do
+  status=0
+  python3 -B -m problem_details_check.cli "$file" || status=$?
+  [[ "$status" == 1 ]]
+done
