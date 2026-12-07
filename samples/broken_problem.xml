@@ -1,0 +1,1 @@
+<problem xmlns="urn:ietf:rfc:7807" xmlns:ext="https://example.net/ns"><type>https://example.com/probs/out-of-credit</type><status>403</status><title>Example</title><title>Again</title><ext:trace_id>abc-99</ext:trace_id><accounts><i>one</i><extra>two</extra></accounts></problem>
