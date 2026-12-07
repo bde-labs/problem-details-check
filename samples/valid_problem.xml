@@ -1,0 +1,1 @@
+<problem xmlns="urn:ietf:rfc:7807"><type>https://example.com/probs/out-of-credit</type><title>You do not have enough credit.</title><status>403</status><detail>Your current balance is 30.</detail><instance>/account/12345/msgs/abc</instance><balance>30</balance><accounts><i>/account/12345</i><i>/account/67890</i></accounts></problem>
